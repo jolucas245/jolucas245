@@ -1,4 +1,4 @@
-## Hi, I'm João, Salesforce Developer and BugHunter (Ethical Hacker) 👋
+## Hi, I'm João, Salesforce Developer and Ethical Hacker 👋
 
 <div align="center">
   <a href="https://github.com/jolucas245">
@@ -37,6 +37,5 @@
   
   <div align="center"> 
     <a href="https://www.youtube.com/" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-    <a href="https://discord.com/invite/avilaJoao#9355" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
     <a href="https://www.linkedin.com/in/jolucas245" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0B66C3?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
     <a href = "mailto:jolucas245@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
